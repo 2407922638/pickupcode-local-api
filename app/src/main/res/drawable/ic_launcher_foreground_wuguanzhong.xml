@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 吴冠中（《双燕》大面积留白墙面 + 极黑顶面门洞几何块 + 一点朱红印章） -->
+    <path android:fillColor="#FF181818" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FFF2F1EC" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#FF181818" android:pathData="M32.050,48.944 L39.010,52.810 L39.010,58.759 L32.050,54.892 Z" />
+    <path android:fillColor="#FF181818" android:pathData="M43.828,62.625 L49.717,65.897 L49.717,81.363 L43.828,78.091 Z" />
+    <path android:fillColor="#FF181818" android:pathData="M54.000,54.000 L80.768,39.129 L80.768,43.293 L54.000,58.164 Z" />
+    <path android:fillColor="#FF181818" android:pathData="M60.424,60.543 L66.313,57.272 L66.313,62.625 L60.424,65.897 Z" />
+    <path android:fillColor="#00000000" android:pathData="M73.273,50.431 Q74.879,47.754 76.485,48.646" android:strokeColor="#FF181818" android:strokeWidth="1.200" android:strokeLineCap="round" />
+    <path android:fillColor="#00000000" android:pathData="M69.525,54.297 Q70.864,52.067 72.202,52.810" android:strokeColor="#FF181818" android:strokeWidth="1.100" android:strokeLineCap="round" />
+    <path android:fillColor="#FFD62828" android:pathData="M72.202,65.302 L76.485,62.923 L76.485,67.086 L72.202,69.466 Z" />
+    <path android:fillColor="#00000000" android:pathData="M27.232,39.129 L54.000,54.000 L80.768,39.129 M54.000,54.000 L54.000,83.742" android:strokeColor="#FF181818" android:strokeWidth="1.100" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,24.258 L80.768,39.129 L80.768,68.871 L54.000,83.742 L27.232,68.871 L27.232,39.129 Z" android:strokeColor="#FF181818" android:strokeWidth="1.100" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+</vector>

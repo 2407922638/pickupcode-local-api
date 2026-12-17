@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 巴斯奎特（涂鸦叠色块面、粗犷锯齿线条与标志性三尖皇冠） -->
+    <path android:fillColor="#FF1A1A1A" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FF1E40AF" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FFD62828" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#FFF5B700" android:pathData="M29.373,44.483 L43.828,50.728 L42.222,63.517 L30.444,59.354 Z" />
+    <path android:fillColor="#FFF7F4EA" android:pathData="M38.475,62.030 L51.859,67.086 L50.788,78.983 L36.868,72.440 Z" />
+    <path android:fillColor="#FF1A1A1A" android:pathData="M57.212,56.974 L77.020,47.754 L75.414,61.138 L58.283,68.871 Z" />
+    <path android:fillColor="#FF00A8E8" android:pathData="M59.889,70.953 L75.950,60.841 L74.344,68.871 L58.818,78.686 Z" />
+    <path android:fillColor="#00000000" android:pathData="M31.515,64.707 L35.798,63.517 M31.515,61.138 L35.798,67.086 M40.081,67.086 L49.182,71.548 M40.081,70.061 L48.646,74.225 M60.424,59.354 L74.344,53.405 M60.424,63.517 L74.344,56.974" android:strokeColor="#FF1A1A1A" android:strokeWidth="1.700" android:strokeLineCap="round" />
+    <path android:fillColor="#00000000" android:pathData="M60.424,61.138 L74.344,54.595" android:strokeColor="#FFF5B700" android:strokeWidth="1.700" android:strokeLineCap="round" />
+    <path android:fillColor="#FFF5B700" android:pathData="M41.151,38.534 L52.394,31.694 L51.323,37.642 L62.566,34.965 L57.748,41.211 L68.455,40.616 L55.606,46.564 Z" android:strokeColor="#FFF7F4EA" android:strokeWidth="1.400" android:strokeLineJoin="miter" />
+    <path android:fillColor="#00000000" android:pathData="M27.232,39.129 L54.000,54.000 L80.768,39.129 M54.000,54.000 L54.000,83.742" android:strokeColor="#FF141414" android:strokeWidth="1.600" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,24.258 L80.768,39.129 L80.768,68.871 L54.000,83.742 L27.232,68.871 L27.232,39.129 Z" android:strokeColor="#FF141414" android:strokeWidth="1.600" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+</vector>

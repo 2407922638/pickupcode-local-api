@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 查理·哈珀（硬边无渐变复古自然几何拼图） -->
+    <path android:fillColor="#FFF4EEDB" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FF6D8B4C" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FF2F6C7A" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#FFC94430" android:pathData="M32.050,63.220 L40.616,51.918 L49.182,72.737 Z" />
+    <path android:fillColor="#FF1C1C1C" android:pathData="M38.475,54.892 L42.757,57.272 L40.616,59.651 Z" />
+    <path android:fillColor="#FFE5A938" android:pathData="M40.616,57.866 L43.828,61.435 L40.616,60.841 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M40.616,57.272 L40.510,57.600 L40.213,57.745 L39.784,57.679 L39.307,57.414 L38.878,57.004 L38.581,56.528 L38.475,56.082 L38.581,55.754 L38.878,55.608 L39.307,55.675 L39.784,55.939 L40.213,56.350 L40.510,56.826 Z" />
+    <path android:fillColor="#FFE0A938" android:pathData="M58.283,61.733 L67.384,51.323 L76.485,51.621 Z" />
+    <path android:fillColor="#FFF4EEDB" android:pathData="M58.283,68.871 L67.384,58.461 L76.485,58.759 Z" />
+    <path android:fillColor="#FFE0A938" android:pathData="M58.283,76.009 L67.384,65.599 L76.485,65.897 Z" />
+    <path android:fillColor="#FFC94430" android:pathData="M44.631,33.924 L63.369,33.924 L63.369,44.334 L44.631,44.334 Z" />
+    <path android:fillColor="#FFE0A938" android:pathData="M49.182,36.452 L58.818,36.452 L58.818,41.806 L49.182,41.806 Z" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,24.258 L80.768,39.129 L80.768,68.871 L54.000,83.742 L27.232,68.871 L27.232,39.129 Z" android:strokeColor="#FF2B3427" android:strokeWidth="0.950" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+</vector>

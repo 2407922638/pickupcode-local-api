@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 亨利·马蒂斯（《蜗牛》白底箱面剪纸感微歪斜高饱和螺旋拼贴色块） -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FFF6F5F0" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FFEBE9E2" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#FFE63946" android:pathData="M52.929,28.422 L63.101,32.288 L56.677,37.047 L47.040,32.883 Z" />
+    <path android:fillColor="#FF2A9D8F" android:pathData="M64.707,34.370 L71.132,40.319 L61.495,43.888 L55.071,38.534 Z" />
+    <path android:fillColor="#FFF4D35E" android:pathData="M51.323,38.832 L58.818,44.185 L49.717,48.052 L42.757,42.401 Z" />
+    <path android:fillColor="#FF2563EB" android:pathData="M43.828,34.073 L51.323,37.047 L42.222,41.508 L34.192,38.237 Z" />
+    <path android:fillColor="#FFFF9F1C" android:pathData="M30.444,45.077 L40.081,49.241 L39.010,58.164 L29.909,54.297 Z" />
+    <path android:fillColor="#FF8338EC" android:pathData="M41.687,51.918 L50.788,58.759 L49.717,68.276 L40.616,61.435 Z" />
+    <path android:fillColor="#FF2A9D8F" android:pathData="M31.515,57.569 L41.151,61.733 L42.222,73.035 L32.050,67.979 Z" />
+    <path android:fillColor="#FFE63946" android:pathData="M43.293,66.492 L50.788,70.061 L50.252,78.091 L42.757,74.522 Z" />
+    <path android:fillColor="#FF2563EB" android:pathData="M57.748,56.082 L67.919,51.621 L66.849,61.138 L57.212,65.302 Z" />
+    <path android:fillColor="#FFE63946" android:pathData="M69.525,48.944 L77.556,45.672 L77.020,57.272 L68.990,59.948 Z" />
+    <path android:fillColor="#FFF4D35E" android:pathData="M57.748,67.979 L66.313,62.625 L66.849,72.440 L58.283,77.794 Z" />
+    <path android:fillColor="#FF2A9D8F" android:pathData="M68.455,63.220 L77.020,57.272 L76.485,67.681 L67.919,73.035 Z" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,24.258 L80.768,39.129 L80.768,68.871 L54.000,83.742 L27.232,68.871 L27.232,39.129 Z" android:strokeColor="#FFCFCBC0" android:strokeWidth="0.950" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+</vector>

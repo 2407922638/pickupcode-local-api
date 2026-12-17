@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_glass_bg"
+    android:baselineAligned="false"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:paddingHorizontal="7dp"
+    android:paddingVertical="5dp">
+
+    <FrameLayout
+        android:id="@+id/widget_shortcut_slot_0"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <ImageView
+            android:id="@+id/widget_shortcut_icon_0"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_gravity="center"
+            android:contentDescription="快捷入口1"
+            android:foreground="@drawable/widget_icon_ripple"
+            android:paddingHorizontal="2dp"
+            android:scaleType="fitCenter" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/widget_shortcut_slot_1"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <ImageView
+            android:id="@+id/widget_shortcut_icon_1"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_gravity="center"
+            android:contentDescription="快捷入口2"
+            android:foreground="@drawable/widget_icon_ripple"
+            android:paddingHorizontal="2dp"
+            android:scaleType="fitCenter" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/widget_shortcut_slot_2"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <ImageView
+            android:id="@+id/widget_shortcut_icon_2"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_gravity="center"
+            android:contentDescription="快捷入口3"
+            android:foreground="@drawable/widget_icon_ripple"
+            android:paddingHorizontal="2dp"
+            android:scaleType="fitCenter" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/widget_shortcut_slot_3"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+
+        <ImageView
+            android:id="@+id/widget_shortcut_icon_3"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_gravity="center"
+            android:contentDescription="快捷入口4"
+            android:foreground="@drawable/widget_icon_ripple"
+            android:paddingHorizontal="2dp"
+            android:scaleType="fitCenter" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/widget_shortcut_slot_4"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/widget_shortcut_icon_4"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_gravity="center"
+            android:contentDescription="快捷入口5"
+            android:foreground="@drawable/widget_icon_ripple"
+            android:paddingHorizontal="2dp"
+            android:scaleType="fitCenter" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/widget_shortcut_slot_5"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/widget_shortcut_icon_5"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_gravity="center"
+            android:contentDescription="快捷入口6"
+            android:foreground="@drawable/widget_icon_ripple"
+            android:paddingHorizontal="2dp"
+            android:scaleType="fitCenter" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/widget_shortcut_slot_6"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/widget_shortcut_icon_6"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_gravity="center"
+            android:contentDescription="快捷入口7"
+            android:foreground="@drawable/widget_icon_ripple"
+            android:paddingHorizontal="2dp"
+            android:scaleType="fitCenter" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/widget_shortcut_empty"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:maxLines="1"
+        android:text="前往设置开启快捷入口"
+        android:textColor="@color/widget_text_secondary"
+        android:textSize="12.5dp"
+        android:visibility="gone" />
+
+</LinearLayout>

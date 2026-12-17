@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 路易斯·巴拉甘（《吉拉迪住宅》纯白、洋红、暖黄块面 + 锐利斜切投影） -->
+    <path android:fillColor="#FFFAF8F4" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FFD81B60" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FFF9B218" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#FF1E4DB7" android:pathData="M54.000,76.604 L80.768,61.733 L80.768,68.871 L54.000,83.742 Z" />
+    <path android:fillColor="#FF8E1042" android:fillAlpha="0.680" android:pathData="M38.475,45.375 L54.000,54.000 L54.000,76.604 L32.050,71.548 L27.232,68.871 Z" />
+    <path android:fillColor="#FFD81B60" android:pathData="M44.364,29.612 L71.132,44.483 L66.313,47.159 L39.545,32.288 Z" />
+    <path android:fillColor="#FFE3970D" android:pathData="M66.313,47.159 L71.132,44.483 L71.132,67.086 L66.313,69.763 Z" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,24.258 L80.768,39.129 L80.768,68.871 L54.000,83.742 L27.232,68.871 L27.232,39.129 Z" android:strokeColor="#FFCFC9BF" android:strokeWidth="0.850" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+</vector>

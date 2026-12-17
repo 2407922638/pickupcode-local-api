@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 保罗·兰德（IBM 等距平行负空间条纹切割） -->
+    <path android:fillColor="#FFF4F7FB" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FFE4ECF7" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#FF1F70C1" android:pathData="M54.000,54.446 L80.768,39.575 L80.768,41.285 L54.000,56.156 Z" />
+    <path android:fillColor="#FF1F70C1" android:pathData="M54.000,58.164 L80.768,43.293 L80.768,45.003 L54.000,59.874 Z" />
+    <path android:fillColor="#FF1F70C1" android:pathData="M54.000,61.882 L80.768,47.011 L80.768,48.721 L54.000,63.592 Z" />
+    <path android:fillColor="#FF1F70C1" android:pathData="M54.000,65.599 L80.768,50.728 L80.768,52.439 L54.000,67.310 Z" />
+    <path android:fillColor="#FF1F70C1" android:pathData="M54.000,69.317 L80.768,54.446 L80.768,56.156 L54.000,71.027 Z" />
+    <path android:fillColor="#FF1F70C1" android:pathData="M54.000,73.035 L80.768,58.164 L80.768,59.874 L54.000,74.745 Z" />
+    <path android:fillColor="#FF1F70C1" android:pathData="M54.000,76.753 L80.768,61.882 L80.768,63.592 L54.000,78.463 Z" />
+    <path android:fillColor="#FF1F70C1" android:pathData="M54.000,80.470 L80.768,65.599 L80.768,67.310 L54.000,82.181 Z" />
+    <path android:fillColor="#FF1657A0" android:pathData="M29.909,56.082 L51.323,67.979 L51.323,70.001 L29.909,58.104 Z" />
+    <path android:fillColor="#FF1657A0" android:pathData="M29.909,59.502 L51.323,71.399 L51.323,73.422 L29.909,61.525 Z" />
+    <path android:fillColor="#FF1657A0" android:pathData="M29.909,62.923 L51.323,74.819 L51.323,76.842 L29.909,64.945 Z" />
+    <path android:fillColor="#FF1657A0" android:pathData="M29.909,66.343 L51.323,78.240 L51.323,80.262 L29.909,68.365 Z" />
+    <path android:fillColor="#FF1F70C1" android:pathData="M44.631,29.463 L71.399,44.334 L70.382,44.899 L43.614,30.028 Z" />
+    <path android:fillColor="#FF1F70C1" android:pathData="M42.918,30.415 L69.686,45.286 L68.669,45.851 L41.901,30.980 Z" />
+    <path android:fillColor="#FF1F70C1" android:pathData="M41.205,31.366 L67.973,46.237 L66.956,46.802 L40.188,31.931 Z" />
+    <path android:fillColor="#FF1F70C1" android:pathData="M39.492,32.318 L66.260,47.189 L65.243,47.754 L38.475,32.883 Z" />
+    <path android:fillColor="#FF1F70C1" android:pathData="M37.779,33.270 L64.547,48.141 L63.529,48.706 L36.761,33.835 Z" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,24.258 L80.768,39.129 L80.768,68.871 L54.000,83.742 L27.232,68.871 L27.232,39.129 Z" android:strokeColor="#FF12457D" android:strokeWidth="1.150" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+</vector>

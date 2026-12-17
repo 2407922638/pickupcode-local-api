@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 奥托·艾舍（1972 慕尼黑奥运 45° 模块化网格与清新蓝绿黄） -->
+    <path android:fillColor="#FFF4F7FA" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FF009FE3" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FF76B82A" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#FF009FE3" android:pathData="M48.646,27.232 L75.414,42.103 L71.132,44.483 L44.364,29.612 Z" />
+    <path android:fillColor="#FF76B82A" android:pathData="M42.757,30.504 L69.525,45.375 L65.243,47.754 L38.475,32.883 Z" />
+    <path android:fillColor="#FFFFDD00" android:pathData="M36.868,33.775 L63.636,48.646 L59.354,51.026 L32.586,36.155 Z" />
+    <path android:fillColor="#00000000" android:pathData="M33.656,58.164 L40.616,54.297 L47.576,65.897 M40.616,55.487 L40.616,70.358" android:strokeColor="#FFFFFFFF" android:strokeWidth="3.200" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#FFFFDD00" android:pathData="M71.132,52.810 L70.948,53.831 L70.416,54.956 L69.587,56.075 L68.542,57.078 L67.384,57.866 L66.226,58.364 L65.181,58.522 L64.352,58.325 L63.820,57.791 L63.636,56.974 L63.820,55.953 L64.352,54.828 L65.181,53.710 L66.226,52.707 L67.384,51.918 L68.542,51.420 L69.587,51.262 L70.416,51.460 L70.948,51.993 Z" />
+    <path android:fillColor="#00000000" android:pathData="M59.889,66.194 L74.879,57.866 M59.889,72.143 L70.596,66.194" android:strokeColor="#FFFFFFFF" android:strokeWidth="3.000" android:strokeLineCap="round" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,24.258 L80.768,39.129 L80.768,68.871 L54.000,83.742 L27.232,68.871 L27.232,39.129 Z" android:strokeColor="#FF006D9E" android:strokeWidth="0.950" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+</vector>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 瓦西里·康定斯基（《构图第八号》米白底细黑交叉线、棋盘格与彩圆跨越棱线） -->
+    <path android:fillColor="#FFF4EFE1" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FFE9E2CE" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FFDCD3BC" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#FF1A1A1A" android:pathData="M30.980,59.651 L34.192,61.436 L34.192,64.410 L30.980,62.625 Z" />
+    <path android:fillColor="#FFF4EFE1" android:pathData="M34.192,61.436 L37.404,63.220 L37.404,66.194 L34.192,64.410 Z" />
+    <path android:fillColor="#FF1A1A1A" android:pathData="M37.404,63.220 L40.616,65.005 L40.616,67.979 L37.404,66.194 Z" />
+    <path android:fillColor="#FFF4EFE1" android:pathData="M40.616,65.005 L43.828,66.789 L43.828,69.763 L40.616,67.979 Z" />
+    <path android:fillColor="#FFF4EFE1" android:pathData="M30.980,62.625 L34.192,64.410 L34.192,67.384 L30.980,65.599 Z" />
+    <path android:fillColor="#FF1A1A1A" android:pathData="M34.192,64.410 L37.404,66.194 L37.404,69.168 L34.192,67.384 Z" />
+    <path android:fillColor="#FFF4EFE1" android:pathData="M37.404,66.194 L40.616,67.979 L40.616,70.953 L37.404,69.168 Z" />
+    <path android:fillColor="#FF1A1A1A" android:pathData="M40.616,67.979 L43.828,69.763 L43.828,72.737 L40.616,70.953 Z" />
+    <path android:fillColor="#FFF2C12E" android:pathData="M32.050,57.272 L50.788,42.698 L62.566,61.733 Z" />
+    <path android:fillColor="#FF223A70" android:pathData="M63.101,72.143 L76.485,50.431 L77.020,65.599 Z" />
+    <path android:fillColor="#FFD94436" android:pathData="M51.700,42.500 C51.700,45.924 48.924,48.700 45.500,48.700 C42.076,48.700 39.300,45.924 39.300,42.500 C39.300,39.076 42.076,36.300 45.500,36.300 C48.924,36.300 51.700,39.076 51.700,42.500 Z" android:strokeColor="#FF141414" android:strokeWidth="2.100" />
+    <path android:fillColor="#FF141414" android:pathData="M48.000,42.500 C48.000,43.881 46.881,45.000 45.500,45.000 C44.119,45.000 43.000,43.881 43.000,42.500 C43.000,41.119 44.119,40.000 45.500,40.000 C46.881,40.000 48.000,41.119 48.000,42.500 Z" />
+    <path android:fillColor="#FF38A3A5" android:pathData="M70.400,56.000 C70.400,58.430 68.430,60.400 66.000,60.400 C63.570,60.400 61.600,58.430 61.600,56.000 C61.600,53.570 63.570,51.600 66.000,51.600 C68.430,51.600 70.400,53.570 70.400,56.000 Z" android:strokeColor="#FF141414" android:strokeWidth="1.400" />
+    <path android:fillColor="#FFE84855" android:pathData="M66.300,36.500 C66.300,38.046 65.046,39.300 63.500,39.300 C61.954,39.300 60.700,38.046 60.700,36.500 C60.700,34.954 61.954,33.700 63.500,33.700 C65.046,33.700 66.300,34.954 66.300,36.500 Z" />
+    <path android:fillColor="#00000000" android:pathData="M30.0,48.0 L77.5,38.0 M34.0,34.0 L74.0,71.0 M54.0,26.0 L42.0,78.0" android:strokeColor="#FF141414" android:strokeWidth="1.250" android:strokeLineCap="round" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,24.258 L80.768,39.129 L80.768,68.871 L54.000,83.742 L27.232,68.871 L27.232,39.129 Z" android:strokeColor="#FF2E2A22" android:strokeWidth="1.050" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+</vector>

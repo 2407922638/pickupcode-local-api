@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 索尔·巴斯（《迷魂记》橙红纯黑剪纸感不规则几何切块） -->
+    <path android:fillColor="#FFF05023" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FFD93B16" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FF161616" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M53.465,26.935 L77.824,38.980 L66.849,41.508 L47.576,32.586 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M41.687,31.099 L71.935,44.036 L64.440,48.200 L35.262,34.668 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M64.440,48.200 L71.935,44.036 L70.596,60.841 L63.101,63.220 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M29.909,44.780 L51.323,54.892 L50.252,78.091 L30.980,68.574 Z" />
+    <path android:fillColor="#FFF05023" android:pathData="M33.389,49.985 L48.111,56.974 L47.040,73.035 L34.192,66.789 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M36.868,55.190 L44.899,59.056 L44.096,67.830 L37.404,64.707 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M39.278,59.205 L42.490,60.692 L42.222,64.410 L39.545,63.220 Z" />
+    <path android:fillColor="#FFF05023" android:pathData="M57.212,71.250 L77.556,57.569 L75.950,67.384 L58.818,78.091 Z" />
+</vector>

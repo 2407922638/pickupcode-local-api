@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 佐藤可士和（高饱和正红直角块面 + 纯白极简网格标签） -->
+    <path android:fillColor="#FFE60012" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FFCC0010" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FFA8000D" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M44.631,29.463 L71.399,44.334 L63.369,48.795 L36.601,33.924 Z" />
+    <path android:fillColor="#FFF2F2F2" android:pathData="M63.369,48.795 L71.399,44.334 L71.399,58.610 L63.369,63.071 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M32.050,48.349 L49.182,57.866 L49.182,74.522 L32.050,65.005 Z" />
+    <path android:fillColor="#FFCC0010" android:pathData="M39.545,52.513 L41.687,53.703 L41.687,70.358 L39.545,69.168 Z" />
+    <path android:fillColor="#FFCC0010" android:pathData="M32.050,55.487 L49.182,65.005 L49.182,67.384 L32.050,57.866 Z" />
+    <path android:fillColor="#FFCC0010" android:pathData="M33.924,51.472 L37.672,53.554 L37.672,56.825 L33.924,54.744 Z" />
+    <path android:fillColor="#FFCC0010" android:pathData="M43.560,66.046 L47.308,68.127 L47.308,71.399 L43.560,69.317 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M63.369,67.235 L71.399,62.774 L71.399,64.558 L63.369,69.020 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M63.369,71.102 L68.722,68.127 L68.722,69.912 L63.369,72.886 Z" />
+</vector>

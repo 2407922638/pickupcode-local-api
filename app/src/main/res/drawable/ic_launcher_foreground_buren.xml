@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 丹尼尔·布伦（等宽黑白竖条纹韵律包裹箱体） -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FFEAECEF" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#FF161616" android:pathData="M27.232,39.129 L31.056,41.253 L31.056,70.995 L27.232,68.871 Z" />
+    <path android:fillColor="#FF161616" android:pathData="M34.880,43.378 L38.704,45.502 L38.704,75.244 L34.880,73.120 Z" />
+    <path android:fillColor="#FF161616" android:pathData="M42.528,47.627 L46.352,49.751 L46.352,79.493 L42.528,77.369 Z" />
+    <path android:fillColor="#FF161616" android:pathData="M50.176,51.876 L54.000,54.000 L54.000,83.742 L50.176,81.618 Z" />
+    <path android:fillColor="#FF161616" android:pathData="M57.824,51.876 L61.648,49.751 L61.648,79.493 L57.824,81.618 Z" />
+    <path android:fillColor="#FF161616" android:pathData="M65.472,47.627 L69.296,45.502 L69.296,75.244 L65.472,77.369 Z" />
+    <path android:fillColor="#FF161616" android:pathData="M73.120,43.378 L76.944,41.253 L76.944,70.995 L73.120,73.120 Z" />
+    <path android:fillColor="#FF161616" android:pathData="M54.000,24.258 L80.768,39.129 L76.944,41.253 L50.176,26.382 Z" />
+    <path android:fillColor="#FF161616" android:pathData="M46.352,28.507 L73.120,43.378 L69.296,45.502 L42.528,30.631 Z" />
+    <path android:fillColor="#FF161616" android:pathData="M38.704,32.756 L65.472,47.627 L61.648,49.751 L34.880,34.880 Z" />
+    <path android:fillColor="#FF161616" android:pathData="M31.056,37.005 L57.824,51.876 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,24.258 L80.768,39.129 L80.768,68.871 L54.000,83.742 L27.232,68.871 L27.232,39.129 Z" android:strokeColor="#FF161616" android:strokeWidth="1.150" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+</vector>

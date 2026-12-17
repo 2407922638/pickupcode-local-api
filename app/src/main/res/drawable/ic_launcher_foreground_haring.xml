@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 基思·哈林（均匀粗黑描边 + 荧光橙蓝平涂 + 外圈放射状黑色短线） -->
+    <path android:fillColor="#FFFFE600" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FFFF5E00" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FF00B2FF" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#00000000" android:pathData="M27.232,39.129 L54.000,54.000 L63.369,48.795 M71.399,44.334 L80.768,39.129 M54.000,54.000 L54.000,83.742" android:strokeColor="#FF111111" android:strokeWidth="2.450" android:strokeLineCap="butt" android:strokeLineJoin="round" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M44.631,29.463 L71.399,44.334 L63.369,48.795 L36.601,33.924 Z" />
+    <path android:fillColor="#FFF4F4F4" android:pathData="M63.369,48.795 L71.399,44.334 L71.399,58.015 L63.369,62.476 Z" />
+    <path android:fillColor="#00000000" android:pathData="M44.631,29.463 L71.399,44.334 L71.399,58.015 L63.369,62.476 L63.369,48.795 L36.601,33.924" android:strokeColor="#FF111111" android:strokeWidth="2.000" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,24.258 L80.768,39.129 L80.768,68.871 L54.000,83.742 L27.232,68.871 L27.232,39.129 Z" android:strokeColor="#FF111111" android:strokeWidth="2.450" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,20.500 L54.000,17.500 M46.500,22.800 L44.500,19.800 M61.500,22.800 L63.500,19.800 M83.800,37.500 L86.800,35.800 M84.500,54.000 L88.000,54.000 M83.800,70.500 L86.800,72.200 M24.200,37.500 L21.200,35.800 M23.500,54.000 L20.000,54.000 M24.200,70.500 L21.200,72.200 M46.500,85.200 L44.500,88.000 M61.500,85.200 L63.500,88.000" android:strokeColor="#FF111111" android:strokeWidth="2.200" android:strokeLineCap="round" />
+</vector>

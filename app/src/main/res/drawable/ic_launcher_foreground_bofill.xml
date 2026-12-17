@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 里卡多·波菲（《红墙》纪念碑谷式台阶门洞 + 珊瑚红、暗红与淡蓝紫） -->
+    <path android:fillColor="#FFF58682" android:pathData="M54.000,24.258 L67.919,31.991 L41.151,46.862 L27.232,39.129 Z" />
+    <path android:fillColor="#FFE0525B" android:pathData="M27.232,39.129 L41.151,46.862 L41.151,76.604 L27.232,68.871 Z" />
+    <path android:fillColor="#FFB0303E" android:pathData="M67.919,31.991 L41.151,46.862 L41.151,76.604 L67.919,61.733 Z" />
+    <path android:fillColor="#FFF58682" android:pathData="M67.919,31.991 L80.768,39.129 L67.919,46.267 L55.071,39.129 Z" />
+    <path android:fillColor="#FFE0525B" android:pathData="M55.071,39.129 L67.919,46.267 L67.919,76.009 L55.071,68.871 Z" />
+    <path android:fillColor="#FFB0303E" android:pathData="M80.768,39.129 L67.919,46.267 L67.919,76.009 L80.768,68.871 Z" />
+    <path android:fillColor="#FF9BB4F0" android:pathData="M55.071,61.435 L67.919,68.574 L54.000,76.306 L41.151,69.168 Z" />
+    <path android:fillColor="#FFE0525B" android:pathData="M41.151,69.168 L54.000,76.306 L54.000,83.742 L41.151,76.604 Z" />
+    <path android:fillColor="#FFB0303E" android:pathData="M67.919,68.574 L54.000,76.306 L54.000,83.742 L67.919,76.009 Z" />
+    <path android:fillColor="#FF9BB4F0" android:pathData="M55.071,54.000 L63.636,58.759 L54.000,64.112 L45.434,59.354 Z" />
+    <path android:fillColor="#FF6F8AD6" android:pathData="M45.434,59.354 L54.000,64.112 L54.000,71.548 L45.434,66.789 Z" />
+    <path android:fillColor="#FF4D66B0" android:pathData="M63.636,58.759 L54.000,64.112 L54.000,71.548 L63.636,66.194 Z" />
+    <path android:fillColor="#FF9BB4F0" android:pathData="M55.071,46.564 L59.354,48.944 L54.000,51.918 L49.717,49.539 Z" />
+    <path android:fillColor="#FF6F8AD6" android:pathData="M49.717,49.539 L54.000,51.918 L54.000,59.354 L49.717,56.974 Z" />
+    <path android:fillColor="#FF4D66B0" android:pathData="M59.354,48.944 L54.000,51.918 L54.000,59.354 L59.354,56.379 Z" />
+    <path android:fillColor="#FF4D66B0" android:pathData="M30.980,55.487 L37.404,59.056 L37.404,70.953 L30.980,67.384 Z" />
+    <path android:fillColor="#FF6F8AD6" android:pathData="M30.980,46.565 L37.404,50.134 L37.404,55.487 L30.980,51.918 Z" />
+    <path android:fillColor="#FF4D66B0" android:pathData="M71.132,49.836 L77.020,46.565 L77.020,54.297 L71.132,57.569 Z" />
+</vector>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 爱德华·霍普（《夜鹰》深墨绿冷暗夜色与暖柠檬黄锐利斜角光影） -->
+    <path android:fillColor="#FF132E30" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FF0F2427" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FF1B3F41" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#FFF8DB66" android:pathData="M30.980,46.565 L52.394,58.461 L52.394,73.332 L30.980,61.436 Z" />
+    <path android:fillColor="#FFE4B839" android:pathData="M55.606,58.461 L74.879,47.754 L74.879,62.625 L55.606,73.332 Z" />
+    <path android:fillColor="#FF9A4228" android:pathData="M30.980,57.272 L52.394,69.168 L52.394,73.332 L30.980,61.436 Z" />
+    <path android:fillColor="#FF7A311C" android:pathData="M55.606,69.168 L74.879,58.461 L74.879,62.625 L55.606,73.332 Z" />
+    <path android:fillColor="#FF132E30" android:pathData="M41.151,52.215 L42.222,52.810 L42.222,67.681 L41.151,67.086 Z" />
+    <path android:fillColor="#FF132E30" android:pathData="M65.243,53.108 L66.313,52.513 L66.313,67.384 L65.243,67.979 Z" />
+    <path android:fillColor="#FFF8DB66" android:fillAlpha="0.280" android:pathData="M30.980,61.436 L52.394,73.332 L47.576,80.173 L27.232,64.707 Z" />
+    <path android:fillColor="#FF265456" android:pathData="M32.050,36.452 L58.818,51.323 L54.000,54.000 L27.232,39.129 Z" />
+</vector>

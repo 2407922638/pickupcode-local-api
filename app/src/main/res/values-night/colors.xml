@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launcher_icon_bg">#FFFFFFFF</color>
+    <color name="launcher_icon_fg">#FFFFFFFF</color>
+    <color name="app_window_bg">#FF000000</color>
+    <!-- Apple iOS 26 Inset Grouped 风格桌面小组件色板（深色模式，与主界面 1:1 同源） -->
+    <color name="widget_glass_bg_start">#ED0C0C0E</color>
+    <color name="widget_glass_bg_end">#E5050507</color>
+    <color name="widget_glass_sheen">#0DFFFFFF</color>
+    <color name="widget_glass_border">#1FFFFFFF</color>
+    <color name="widget_row_bg">#FA1C1C1E</color>
+    <color name="widget_row_border">#16FFFFFF</color>
+    <color name="widget_text_primary">#FFFFFFFF</color>
+    <color name="widget_text_station">#FFFFFFFF</color>
+    <color name="widget_text_secondary">#FF98989F</color>
+    <color name="widget_pill_bg">#FF2C2C2E</color>
+    <color name="widget_pill_text">#FFD1D1D6</color>
+    <color name="widget_btn_bg">#FF2C2C2E</color>
+    <color name="widget_btn_border">#1FFFFFFF</color>
+    <color name="widget_btn_text">#FFFFFFFF</color>
+    <color name="widget_btn_ripple">#33FFFFFF</color>
+    <color name="widget_icon_ripple">#36FFFFFF</color>
+    <!-- 8 组快递房纵向色标（与 Color.kt stationAccentColor 深色模式像素一致） -->
+    <color name="widget_station_spine_c0">#FFFFD60A</color>
+    <color name="widget_station_spine_c1">#FF0A84FF</color>
+    <color name="widget_station_spine_c2">#FF30D158</color>
+    <color name="widget_station_spine_c3">#FFFF9F0A</color>
+    <color name="widget_station_spine_c4">#FF5E5CE6</color>
+    <color name="widget_station_spine_c5">#FF40C8E0</color>
+    <color name="widget_station_spine_c6">#FFBF5AF2</color>
+    <color name="widget_station_spine_c7">#FFFF375F</color>
+</resources>

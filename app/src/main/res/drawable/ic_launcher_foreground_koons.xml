@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 杰夫·昆斯（《气球狗》大圆角膨胀轮廓 + 高反差品红电镀镜面渐变） -->
+    <path android:pathData="M54.000,23.800 Q70.500,29.000 80.600,39.400 Q68.000,48.500 54.000,54.000 Q40.000,48.500 27.400,39.400 Q37.500,29.000 54.000,23.800 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="48.000" android:centerY="35.000" android:gradientRadius="28.000">
+                <item android:offset="0.000" android:color="#FFFFB3D9" />
+                <item android:offset="0.350" android:color="#FFFF2A85" />
+                <item android:offset="0.780" android:color="#FFC2005B" />
+                <item android:offset="1.000" android:color="#FF75003A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M27.400,39.400 Q40.000,48.500 54.000,54.000 Q54.000,69.500 54.000,83.800 Q38.000,77.500 27.400,68.400 Q25.200,54.000 27.400,39.400 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="37.000" android:centerY="55.000" android:gradientRadius="26.000">
+                <item android:offset="0.000" android:color="#FFFF8AC4" />
+                <item android:offset="0.380" android:color="#FFE6006E" />
+                <item android:offset="0.780" android:color="#FF94004A" />
+                <item android:offset="1.000" android:color="#FF52002B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M80.600,39.400 Q68.000,48.500 54.000,54.000 Q54.000,69.500 54.000,83.800 Q70.000,77.500 80.600,68.400 Q82.800,54.000 80.600,39.400 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="71.000" android:centerY="55.000" android:gradientRadius="26.000">
+                <item android:offset="0.000" android:color="#FFFF66B2" />
+                <item android:offset="0.380" android:color="#FFB8005C" />
+                <item android:offset="0.780" android:color="#FF6E0038" />
+                <item android:offset="1.000" android:color="#FF3D0020" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#FFFFFFFF" android:fillAlpha="0.820" android:pathData="M52.200,35.500 L51.897,36.303 L51.016,37.028 L49.644,37.603 L47.916,37.973 L46.000,38.100 L44.084,37.973 L42.356,37.603 L40.984,37.028 L40.103,36.303 L39.800,35.500 L40.103,34.697 L40.984,33.972 L42.356,33.397 L44.084,33.027 L46.000,32.900 L47.916,33.027 L49.644,33.397 L51.016,33.972 L51.897,34.697 Z" />
+    <path android:fillColor="#FFFFFFFF" android:fillAlpha="0.720" android:pathData="M38.900,54.000 L38.783,56.009 L38.442,57.821 L37.911,59.259 L37.242,60.182 L36.500,60.500 L35.758,60.182 L35.089,59.259 L34.558,57.821 L34.217,56.009 L34.100,54.000 L34.217,51.991 L34.558,50.179 L35.089,48.741 L35.758,47.818 L36.500,47.500 L37.242,47.818 L37.911,48.741 L38.442,50.179 L38.783,51.991 Z" />
+    <path android:fillColor="#FFFFB3D9" android:fillAlpha="0.600" android:pathData="M73.500,55.000 L73.402,56.700 L73.118,58.233 L72.676,59.450 L72.118,60.231 L71.500,60.500 L70.882,60.231 L70.324,59.450 L69.882,58.233 L69.598,56.700 L69.500,55.000 L69.598,53.300 L69.882,51.767 L70.324,50.550 L70.882,49.769 L71.500,49.500 L72.118,49.769 L72.676,50.550 L73.118,51.767 L73.402,53.300 Z" />
+</vector>

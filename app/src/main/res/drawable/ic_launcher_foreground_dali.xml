@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 萨尔瓦多·达利（软化熔融垂坠曲线轮廓与沙漠赭蓝超现实配色） -->
+    <path android:fillColor="#FFE8BF74" android:pathData="M54.000,25.500 C66.000,28.500 76.000,33.500 80.500,40.500 C73.000,48.000 64.000,52.500 54.000,55.500 C43.000,51.500 34.500,47.000 27.500,40.500 C35.000,32.500 44.000,27.500 54.000,25.500 Z" />
+    <path android:fillColor="#FFC5833B" android:pathData="M27.500,40.500 C34.500,47.000 43.000,51.500 54.000,55.500 C55.500,65.500 52.500,74.000 54.000,83.200 C44.000,79.500 34.500,73.000 27.800,68.500 C26.200,58.000 29.000,49.000 27.500,40.500 Z" />
+    <path android:fillColor="#FF355C82" android:pathData="M80.500,40.500 C73.000,48.000 64.000,52.500 54.000,55.500 C55.500,65.500 52.500,74.000 54.000,83.200 C64.000,78.500 74.000,73.500 80.200,68.500 C81.800,58.500 79.000,49.500 80.500,40.500 Z" />
+    <path android:fillColor="#FFF7F3E8" android:pathData="M44.500,30.000 C54.000,35.500 65.000,40.500 72.500,45.000 C74.500,53.500 73.000,65.000 69.000,69.500 C64.000,72.500 60.500,66.500 62.500,56.500 C63.200,52.500 63.000,49.500 62.000,48.500 C52.000,43.000 42.500,38.500 36.800,34.500 Z" android:strokeColor="#FF7A5226" android:strokeWidth="1.000" />
+    <path android:fillColor="#00000000" android:pathData="M67.2,58.5 L67.2,53.8 M67.2,58.5 L70.2,60.2" android:strokeColor="#FF2C3E50" android:strokeWidth="1.150" android:strokeLineCap="round" />
+    <path android:fillColor="#FF2C3E50" android:pathData="M68.200,58.500 C68.200,59.052 67.752,59.500 67.200,59.500 C66.648,59.500 66.200,59.052 66.200,58.500 C66.200,57.948 66.648,57.500 67.200,57.500 C67.752,57.500 68.200,57.948 68.200,58.500 Z" />
+</vector>

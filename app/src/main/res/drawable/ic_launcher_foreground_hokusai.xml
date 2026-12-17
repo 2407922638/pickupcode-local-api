@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 葛饰北斋（《神奈川冲浪里》普鲁士蓝、靛青、米白与几何卷曲白浪） -->
+    <path android:fillColor="#FFF2E6CE" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FFF2E6CE" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FFE7D9BE" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <group>
+        <clip-path android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+        <path android:fillColor="#FF0F2547" android:pathData="M27.232,57.569 L36.601,60.989 L46.505,70.061 L54.000,71.250 L54.000,83.742 L27.232,68.871 Z" />
+        <path android:fillColor="#FF1B3B6F" android:pathData="M27.232,60.543 Q32.050,45.970 45.434,55.785 Q39.545,59.056 43.828,68.574 L54.000,74.225 L54.000,79.578 L27.232,64.707 Z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M33.656,51.621 Q41.151,50.431 47.576,57.569 Q43.828,56.677 42.222,58.759 Q38.475,53.108 33.656,51.621 Z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M50.386,58.536 L50.156,59.020 L49.554,59.063 L48.810,58.650 L48.207,57.937 L47.977,57.197 L48.207,56.713 L48.810,56.670 L49.554,57.083 L50.156,57.796 Z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M49.182,62.030 L48.977,62.441 L48.442,62.468 L47.780,62.100 L47.245,61.479 L47.040,60.841 L47.245,60.430 L47.780,60.403 L48.442,60.771 L48.977,61.392 Z" />
+    </group>
+    <group>
+        <clip-path android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+        <path android:fillColor="#FF1B3B6F" android:pathData="M58.283,73.630 L67.384,54.297 L76.485,63.517 Z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M64.172,61.138 L67.384,54.297 L70.596,57.569 L68.722,57.718 L67.384,60.246 L66.046,59.205 Z" />
+        <path android:fillColor="#FF0F2547" android:pathData="M54.000,72.440 L63.101,65.599 L72.202,64.112 L80.768,56.974 L80.768,68.871 L54.000,83.742 Z" />
+        <path android:fillColor="#00000000" android:pathData="M54.000,76.009 Q62.566,68.871 71.132,67.086 T80.768,60.543" android:strokeColor="#FF5D8EC0" android:strokeWidth="1.600" />
+    </group>
+    <path android:fillColor="#FF1B3B6F" android:pathData="M44.364,29.612 L71.132,44.483 L63.636,48.646 L36.868,33.775 Z" />
+    <path android:fillColor="#00000000" android:pathData="M42.222,32.586 Q51.323,34.668 54.000,39.129 T65.778,45.672" android:strokeColor="#FFF2E6CE" android:strokeWidth="1.500" android:strokeLineCap="round" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,24.258 L80.768,39.129 L80.768,68.871 L54.000,83.742 L27.232,68.871 L27.232,39.129 Z" android:strokeColor="#FF1B3B6F" android:strokeWidth="1.100" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+</vector>

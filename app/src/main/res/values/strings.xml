@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">取件码</string>
+    <string name="notification_listener_label">取件码（通知取件码识别）</string>
+    <string name="widget_standard_label">取件码（4×4）</string>
+    <string name="widget_description">取件码 · 4×4 全能桌面组件（顶栏快捷入口 + 下方双列独立待取卡片）</string>
+    <string name="widget_4x3_label">取件码（4×3）</string>
+    <string name="widget_4x3_description">取件码 · 4×3 双列待取桌面组件（纯净双列独立待取卡片，无跳转图标）</string>
+    <string name="widget_3x3_label">取件码（3×3）</string>
+    <string name="widget_3x3_description">取件码 · 3×3 单列待取桌面组件（纯净合并待取卡片，无跳转图标）</string>
+    <string name="widget_compact_label">取件码（4×2）</string>
+    <string name="widget_compact_description">取件码 · 4×2 双列待取桌面组件（纯净双列独立待取卡片，无跳转图标）</string>
+    <string name="widget_3x2_label">取件码（3×2）</string>
+    <string name="widget_3x2_description">取件码 · 3×2 单列待取桌面组件（纯净合并待取卡片，无跳转图标）</string>
+    <string name="widget_shortcut_label">取件码（4×1）</string>
+    <string name="widget_shortcut_description">取件码 · 4×1 快捷入口桌面组件（固定 4 格大图标快捷跳转栏）</string>
+    <string name="widget_shortcut_3x1_label">取件码（3×1）</string>
+    <string name="widget_shortcut_3x1_description">取件码 · 3×1 快捷入口桌面组件（固定 3 格大图标快捷跳转栏）</string>
+</resources>

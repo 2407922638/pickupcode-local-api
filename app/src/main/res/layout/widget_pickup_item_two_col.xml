@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_two_col_row_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:baselineAligned="false"
+    android:orientation="horizontal"
+    android:paddingBottom="6dp">
+
+    <!-- 左列独立小卡（方案 1：Google Keep / HyperOS 双列等宽卡片，右上角圆形 ✓ 核销，取件码独占整卡宽） -->
+    <LinearLayout
+        android:id="@+id/widget_left_card"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginEnd="3dp"
+        android:layout_weight="1"
+        android:background="@drawable/widget_row_bg"
+        android:orientation="vertical"
+        android:paddingHorizontal="9dp"
+        android:paddingTop="6.5dp"
+        android:paddingBottom="7dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/widget_left_station_bar"
+                android:layout_width="3dp"
+                android:layout_height="11dp"
+                android:layout_marginEnd="5dp"
+                android:contentDescription="@null"
+                android:importantForAccessibility="no"
+                android:src="@drawable/widget_station_spine_c1" />
+
+            <TextView
+                android:id="@+id/widget_left_station"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:text="1号快递房"
+                android:textColor="@color/widget_text_station"
+                android:textFontWeight="700"
+                android:textSize="11.5dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/widget_left_btn_done"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:background="@drawable/widget_btn_done"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:paddingHorizontal="7dp"
+                android:paddingVertical="3dp"
+                android:text="已取"
+                android:textColor="@color/widget_btn_text"
+                android:textFontWeight="700"
+                android:textSize="10.5dp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- 下半区自适应剩余高度并垂直居中，避免同行一侧有备注或无备注时取件码偏上 -->
+        <LinearLayout
+            android:id="@+id/widget_left_content_box"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/widget_left_code"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:fontFeatureSettings="tnum"
+                android:includeFontPadding="false"
+                android:letterSpacing="0.02"
+                android:maxLines="1"
+                android:text="J4-1-3108"
+                android:textColor="@color/widget_text_primary"
+                android:textFontWeight="800"
+                android:textSize="16dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/widget_left_product"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:textColor="@color/widget_text_secondary"
+                android:textFontWeight="500"
+                android:textSize="11dp"
+                android:visibility="gone" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 右列独立小卡（奇数末行自动 INVISIBLE 保持严格 50% 双列对称） -->
+    <LinearLayout
+        android:id="@+id/widget_right_card"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="3dp"
+        android:layout_weight="1"
+        android:background="@drawable/widget_row_bg"
+        android:orientation="vertical"
+        android:paddingHorizontal="9dp"
+        android:paddingTop="6.5dp"
+        android:paddingBottom="7dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/widget_right_station_bar"
+                android:layout_width="3dp"
+                android:layout_height="11dp"
+                android:layout_marginEnd="5dp"
+                android:contentDescription="@null"
+                android:importantForAccessibility="no"
+                android:src="@drawable/widget_station_spine_c2" />
+
+            <TextView
+                android:id="@+id/widget_right_station"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:text="2号快递房"
+                android:textColor="@color/widget_text_station"
+                android:textFontWeight="700"
+                android:textSize="11.5dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/widget_right_btn_done"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:background="@drawable/widget_btn_done"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:paddingHorizontal="7dp"
+                android:paddingVertical="3dp"
+                android:text="已取"
+                android:textColor="@color/widget_btn_text"
+                android:textFontWeight="700"
+                android:textSize="10.5dp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- 下半区自适应剩余高度并垂直居中，避免同行一侧有备注或无备注时取件码偏上 -->
+        <LinearLayout
+            android:id="@+id/widget_right_content_box"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/widget_right_code"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:fontFeatureSettings="tnum"
+                android:includeFontPadding="false"
+                android:letterSpacing="0.02"
+                android:maxLines="1"
+                android:text="30-3-6024"
+                android:textColor="@color/widget_text_primary"
+                android:textFontWeight="800"
+                android:textSize="16dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/widget_right_product"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:maxLines="1"
+                android:textColor="@color/widget_text_secondary"
+                android:textFontWeight="500"
+                android:textSize="11dp"
+                android:visibility="gone" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

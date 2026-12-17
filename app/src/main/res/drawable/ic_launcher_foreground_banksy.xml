@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 班克西（高反差黑白模版镂空喷绘 + 一抹标志性正红心形气球） -->
+    <path android:fillColor="#FFEAEAE6" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FF181818" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FFD6D6D1" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#FFEAEAE6" android:pathData="M27.232,39.129 L33.121,42.401 L27.232,47.457 Z" />
+    <path android:fillColor="#FFEAEAE6" android:pathData="M27.232,52.215 L33.656,55.785 L33.656,57.569 L27.232,54.000 Z" />
+    <path android:fillColor="#FFEAEAE6" android:pathData="M47.040,70.953 L54.000,74.819 L54.000,76.604 L47.040,72.737 Z" />
+    <path android:fillColor="#FF181818" android:pathData="M45.702,30.355 L56.141,36.155 L48.646,40.319 L38.207,34.519 Z" />
+    <path android:fillColor="#FF181818" android:pathData="M58.818,37.642 L69.793,43.739 L62.298,47.903 L51.323,41.806 Z" />
+    <path android:fillColor="#FF181818" android:pathData="M63.636,50.431 L71.132,46.267 L71.132,57.569 L63.636,61.733 Z" />
+    <path android:fillColor="#00000000" android:pathData="M65.500,72.500 Q68.000,68.000 69.500,65.700" android:strokeColor="#FF181818" android:strokeWidth="1.050" android:strokeLineCap="round" />
+    <path android:fillColor="#FFE3262E" android:pathData="M69.500,66.300 C64.000,62.700 64.300,57.700 67.200,57.700 C68.700,57.700 69.500,59.200 69.500,60.000 C69.500,59.200 70.300,57.700 71.800,57.700 C74.700,57.700 75.000,62.700 69.500,66.300 Z" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,24.258 L80.768,39.129 L80.768,68.871 L54.000,83.742 L27.232,68.871 L27.232,39.129 Z" android:strokeColor="#FF181818" android:strokeWidth="1.250" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+</vector>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 埃托雷·索特萨斯（孟菲斯黑白颗粒底座 + 高饱和撞色斜切） -->
+    <path android:fillColor="#FFFFD200" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FF00B8A9" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FF2357D4" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#FFFF3B5C" android:pathData="M27.232,44.483 L45.434,49.241 L54.000,61.733 L27.232,52.215 Z" />
+    <path android:fillColor="#FFFFD200" android:pathData="M54.000,61.733 L66.046,47.308 L80.768,45.672 L80.768,52.810 L54.000,68.871 Z" />
+    <path android:fillColor="#FFFF3B5C" android:pathData="M44.631,29.463 L71.399,44.334 L63.369,48.795 L36.601,33.924 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M27.232,60.543 L54.000,75.414 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FFF2F2F2" android:pathData="M54.000,75.414 L80.768,60.543 L80.768,68.871 L54.000,83.742 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M30.444,64.707 L32.586,65.897 L32.586,67.384 L30.444,66.194 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M34.727,69.466 L36.868,70.656 L36.868,72.143 L34.727,70.953 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M39.010,69.168 L41.151,70.358 L41.151,71.845 L39.010,70.656 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M43.293,74.819 L45.434,76.009 L45.434,77.496 L43.293,76.306 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M47.576,74.522 L49.717,75.712 L49.717,77.199 L47.576,76.009 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M50.788,79.281 L52.929,80.470 L52.929,81.957 L50.788,80.768 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M32.586,70.061 L34.727,71.250 L34.727,72.737 L32.586,71.548 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M41.151,72.440 L43.293,73.630 L43.293,75.117 L41.151,73.927 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M56.677,76.901 L58.818,75.712 L58.818,77.199 L56.677,78.388 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M60.960,76.901 L63.101,75.712 L63.101,77.199 L60.960,78.388 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M65.243,70.953 L67.384,69.763 L67.384,71.250 L65.243,72.440 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M69.525,71.548 L71.667,70.358 L71.667,71.845 L69.525,73.035 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M73.808,66.789 L75.950,65.599 L75.950,67.086 L73.808,68.276 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M77.020,67.979 L79.162,66.789 L79.162,68.276 L77.020,69.466 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M63.101,73.927 L65.243,72.737 L65.243,74.225 L63.101,75.414 Z" />
+    <path android:fillColor="#FF141414" android:pathData="M72.202,71.548 L74.344,70.358 L74.344,71.845 L72.202,73.035 Z" />
+    <path android:fillColor="#00000000" android:pathData="M44.631,33.924 L51.859,34.965 L51.323,40.021 L60.157,40.170 L61.495,45.077" android:strokeColor="#FF141414" android:strokeWidth="1.800" android:strokeLineCap="round" android:strokeLineJoin="miter" />
+    <path android:fillColor="#00000000" android:pathData="M27.232,39.129 L54.000,54.000 L80.768,39.129 M54.000,54.000 L54.000,83.742" android:strokeColor="#FF141414" android:strokeWidth="1.400" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,24.258 L80.768,39.129 L80.768,68.871 L54.000,83.742 L27.232,68.871 L27.232,39.129 Z" android:strokeColor="#FF141414" android:strokeWidth="1.400" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+</vector>

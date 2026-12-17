@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 米勒-布罗克曼（瑞士网格秩序与数学等比缩放倾斜几何阵列） -->
+    <path android:fillColor="#FFF5F2E8" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FFEAE5D7" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FFDCD6C6" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <group>
+        <clip-path android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+        <path android:fillColor="#FF181818" android:pathData="M30.444,45.077 L34.192,47.159 L34.192,50.990 L30.444,48.908 Z" />
+        <path android:fillColor="#FFD93125" android:pathData="M36.333,48.944 L41.687,51.918 L41.687,57.391 L36.333,54.416 Z" />
+        <path android:fillColor="#FF181818" android:pathData="M43.828,54.297 L51.323,58.461 L51.323,66.123 L43.828,61.959 Z" />
+        <path android:fillColor="#FF1C4E80" android:pathData="M30.980,54.297 L36.333,57.272 L36.333,62.744 L30.980,59.770 Z" />
+        <path android:fillColor="#FF181818" android:pathData="M38.475,59.651 L45.970,63.815 L45.970,71.476 L38.475,67.313 Z" />
+        <path android:fillColor="#FFD93125" android:pathData="M31.515,63.517 L37.404,66.789 L37.404,72.809 L31.515,69.537 Z" />
+        <path android:fillColor="#FF1C4E80" android:pathData="M40.616,70.358 L49.717,75.414 L49.717,84.718 L40.616,79.661 Z" />
+    </group>
+    <group>
+        <clip-path android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+        <path android:fillColor="#FF181818" android:pathData="M56.677,56.082 L64.172,51.918 L64.172,59.580 L56.677,63.743 Z" />
+        <path android:fillColor="#FFD93125" android:pathData="M66.313,51.323 L71.667,48.349 L71.667,53.822 L66.313,56.796 Z" />
+        <path android:fillColor="#FF1C4E80" android:pathData="M73.808,47.754 L77.556,45.672 L77.556,49.503 L73.808,51.585 Z" />
+        <path android:fillColor="#FF1C4E80" android:pathData="M57.748,66.194 L63.636,62.923 L63.636,68.942 L57.748,72.214 Z" />
+        <path android:fillColor="#FF181818" android:pathData="M65.778,61.138 L73.808,56.677 L73.808,64.886 L65.778,69.347 Z" />
+        <path android:fillColor="#FFD93125" android:pathData="M59.354,74.225 L67.919,69.466 L67.919,78.222 L59.354,82.981 Z" />
+    </group>
+    <path android:fillColor="#FF181818" android:pathData="M45.970,31.099 L49.717,33.181 L45.970,35.263 L42.222,33.181 Z" />
+    <path android:fillColor="#FFD93125" android:pathData="M52.126,33.627 L57.480,36.601 L52.126,39.575 L46.773,36.601 Z" />
+    <path android:fillColor="#FF1C4E80" android:pathData="M60.424,36.750 L68.455,41.211 L60.424,45.672 L52.394,41.211 Z" />
+    <path android:fillColor="#00000000" android:pathData="M27.232,39.129 L54.000,54.000 L80.768,39.129 M54.000,54.000 L54.000,83.742" android:strokeColor="#FF181818" android:strokeWidth="1.050" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,24.258 L80.768,39.129 L80.768,68.871 L54.000,83.742 L27.232,68.871 L27.232,39.129 Z" android:strokeColor="#FF181818" android:strokeWidth="1.050" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+</vector>

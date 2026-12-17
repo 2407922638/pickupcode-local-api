@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 勒·柯布西耶（《萨伏伊别墅》纯白方盒、横向长条窗、纤细底层柱廊与建筑色） -->
+    <path android:fillColor="#FFD8DCE2" android:pathData="M54.000,56.379 L76.485,68.871 L54.000,81.363 L31.515,68.871 Z" />
+    <path android:fillColor="#00000000" android:pathData="M33.656,68.276 L33.656,60.543" android:strokeColor="#FF2B3038" android:strokeWidth="2.100" android:strokeLineCap="butt" />
+    <path android:fillColor="#00000000" android:pathData="M43.828,73.927 L43.828,66.194" android:strokeColor="#FF2B3038" android:strokeWidth="2.100" android:strokeLineCap="butt" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,79.578 L54.000,71.845" android:strokeColor="#FF2B3038" android:strokeWidth="2.100" android:strokeLineCap="butt" />
+    <path android:fillColor="#00000000" android:pathData="M64.172,73.927 L64.172,66.194" android:strokeColor="#FF2B3038" android:strokeWidth="2.100" android:strokeLineCap="butt" />
+    <path android:fillColor="#00000000" android:pathData="M74.344,68.276 L74.344,60.543" android:strokeColor="#FF2B3038" android:strokeWidth="2.100" android:strokeLineCap="butt" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M54.000,27.827 L80.768,42.698 L54.000,57.569 L27.232,42.698 Z" />
+    <path android:fillColor="#FFF2F3F5" android:pathData="M27.232,42.698 L54.000,57.569 L54.000,76.604 L27.232,61.733 Z" />
+    <path android:fillColor="#FFE2E5EA" android:pathData="M80.768,42.698 L54.000,57.569 L54.000,76.604 L80.768,61.733 Z" />
+    <path android:fillColor="#FF262C36" android:pathData="M27.232,48.646 L54.000,63.517 L54.000,70.656 L27.232,55.785 Z" />
+    <path android:fillColor="#FF1B2028" android:pathData="M80.768,48.646 L54.000,63.517 L54.000,70.656 L80.768,55.785 Z" />
+    <path android:fillColor="#00000000" android:pathData="M33.924,52.364 L33.924,59.502" android:strokeColor="#FFFFFFFF" android:strokeWidth="0.900" />
+    <path android:fillColor="#00000000" android:pathData="M74.076,52.364 L74.076,59.502" android:strokeColor="#FFD8DCE2" android:strokeWidth="0.900" />
+    <path android:fillColor="#00000000" android:pathData="M40.616,56.082 L40.616,63.220" android:strokeColor="#FFFFFFFF" android:strokeWidth="0.900" />
+    <path android:fillColor="#00000000" android:pathData="M67.384,56.082 L67.384,63.220" android:strokeColor="#FFD8DCE2" android:strokeWidth="0.900" />
+    <path android:fillColor="#00000000" android:pathData="M47.308,59.800 L47.308,66.938" android:strokeColor="#FFFFFFFF" android:strokeWidth="0.900" />
+    <path android:fillColor="#00000000" android:pathData="M60.692,59.800 L60.692,66.938" android:strokeColor="#FFD8DCE2" android:strokeWidth="0.900" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M54.000,29.017 L67.384,36.452 L56.677,42.401 L43.293,34.965 Z" />
+    <path android:fillColor="#FFC94A38" android:pathData="M43.293,34.965 L56.677,42.401 L56.677,46.565 L43.293,39.129 Z" />
+    <path android:fillColor="#FF26538D" android:pathData="M67.384,36.452 L56.677,42.401 L56.677,46.565 L67.384,40.616 Z" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,27.827 L80.768,42.698 L80.768,61.733 L54.000,76.604 L27.232,61.733 L27.232,42.698 Z" android:strokeColor="#FF2B3038" android:strokeWidth="1.050" android:strokeLineJoin="miter" />
+</vector>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 克里斯托夫妇（银蓝哑光织物包裹折痕 + 正红色十字捆扎绳） -->
+    <path android:fillColor="#FFE2E9F2" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FFC2CFE0" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FF9FB0C6" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#00000000" android:pathData="M52.394,27.530 L54.803,37.196 M73.273,39.129 L57.212,39.129 M36.333,39.426 L51.323,39.426 M29.373,45.672 L40.081,59.948 M30.444,65.302 L40.616,62.625 M51.323,59.056 L41.687,61.435 M56.677,59.651 L66.849,61.138 M77.556,46.267 L67.919,59.948 M76.485,65.302 L68.455,62.030" android:strokeColor="#FF7D8FA6" android:strokeWidth="0.950" android:strokeLineCap="round" />
+    <path android:fillColor="#00000000" android:pathData="M40.616,31.694 L67.384,46.564 L67.384,76.306" android:strokeColor="#FFD92929" android:strokeWidth="2.100" android:strokeLineCap="butt" android:strokeLineJoin="miter" />
+    <path android:fillColor="#00000000" android:pathData="M67.384,31.694 L40.616,46.565 L40.616,76.306" android:strokeColor="#FFD92929" android:strokeWidth="2.100" android:strokeLineCap="butt" android:strokeLineJoin="miter" />
+    <path android:fillColor="#00000000" android:pathData="M27.232,54.000 L54.000,68.871 L80.768,54.000" android:strokeColor="#FFD92929" android:strokeWidth="2.100" android:strokeLineCap="butt" android:strokeLineJoin="miter" />
+    <path android:fillColor="#FFB81D1D" android:pathData="M56.141,40.319 L55.159,40.683 L54.000,40.811 L52.841,40.683 L51.859,40.319 L51.202,39.773 L50.972,39.129 L51.202,38.485 L51.859,37.939 L52.841,37.575 L54.000,37.447 L55.159,37.575 L56.141,37.939 L56.798,38.485 L57.028,39.129 L56.798,39.773 Z" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,24.258 L80.768,39.129 L80.768,68.871 L54.000,83.742 L27.232,68.871 L27.232,39.129 Z" android:strokeColor="#FF8A9BB0" android:strokeWidth="0.950" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+</vector>

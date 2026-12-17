@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 约瑟夫·阿尔伯斯（《向正方形致敬》三面 3 层嵌套同心纯色块） -->
+    <path android:fillColor="#FFC99A2E" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FFE3B842" android:pathData="M53.197,29.165 L71.935,39.575 L53.197,49.985 L34.459,39.575 Z" />
+    <path android:fillColor="#FFF6DC74" android:pathData="M52.929,34.370 L62.566,39.724 L52.929,45.077 L43.293,39.724 Z" />
+    <path android:fillColor="#FF186073" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FF26879B" android:pathData="M31.247,46.713 L49.985,57.123 L49.985,77.942 L31.247,67.533 Z" />
+    <path android:fillColor="#FF4DB3BD" android:pathData="M35.798,54.595 L45.434,59.948 L45.434,70.656 L35.798,65.302 Z" />
+    <path android:fillColor="#FF132F4C" android:pathData="M54.000,54.000 L80.768,39.129 L80.768,68.871 L54.000,83.742 Z" />
+    <path android:fillColor="#FF1E4B75" android:pathData="M58.015,57.123 L76.753,46.713 L76.753,67.533 L58.015,77.942 Z" />
+    <path android:fillColor="#FF356FA1" android:pathData="M62.566,59.948 L72.202,54.595 L72.202,65.302 L62.566,70.656 Z" />
+</vector>

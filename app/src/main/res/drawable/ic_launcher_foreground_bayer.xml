@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 赫伯特·拜耶（包豪斯红黄蓝三原色与圆、方、三角几何模块） -->
+    <path android:fillColor="#FFF5F2E9" android:pathData="M54.000,24.258 L80.768,39.129 L54.000,54.000 L27.232,39.129 Z" />
+    <path android:fillColor="#FF181818" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,83.742 L27.232,68.871 Z" />
+    <path android:fillColor="#FFEAE5D8" android:pathData="M80.768,39.129 L54.000,54.000 L54.000,83.742 L80.768,68.871 Z" />
+    <path android:fillColor="#FFF3C614" android:pathData="M64.172,33.478 L55.606,48.944 L36.333,38.237 Z" />
+    <path android:fillColor="#FFE22B24" android:pathData="M31.515,46.267 L49.717,56.379 L49.717,76.604 L31.515,66.492 Z" />
+    <path android:fillColor="#FF181818" android:pathData="M36.333,54.297 L44.899,59.056 L44.899,68.574 L36.333,63.815 Z" />
+    <path android:fillColor="#FF1C4EA1" android:pathData="M75.950,56.082 L75.735,58.054 L75.101,60.166 L74.081,62.312 L72.725,64.385 L71.101,66.279 L69.290,67.901 L67.384,69.168 L65.478,70.019 L63.667,70.408 L62.043,70.319 L60.687,69.753 L59.667,68.741 L59.033,67.333 L58.818,65.599 L59.033,63.627 L59.667,61.515 L60.687,59.369 L62.043,57.297 L63.667,55.402 L65.478,53.781 L67.384,52.513 L69.290,51.663 L71.101,51.273 L72.725,51.363 L74.081,51.928 L75.101,52.940 L75.735,54.348 Z" />
+    <path android:fillColor="#FF181818" android:pathData="M57.212,76.604 L77.556,65.302 L77.556,67.681 L57.212,78.983 Z" />
+    <path android:fillColor="#00000000" android:pathData="M27.232,39.129 L54.000,54.000 L80.768,39.129 M54.000,54.000 L54.000,83.742" android:strokeColor="#FF181818" android:strokeWidth="1.250" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,24.258 L80.768,39.129 L80.768,68.871 L54.000,83.742 L27.232,68.871 L27.232,39.129 Z" android:strokeColor="#FF181818" android:strokeWidth="1.250" android:strokeLineCap="butt" android:strokeLineJoin="miter" android:strokeMiterLimit="6" />
+</vector>

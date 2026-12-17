@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 百水先生（刻意取消直线、自然波浪轮廓、缤纷拼贴色块与金色洋葱圆顶） -->
+    <path android:fillColor="#FF3DA35D" android:pathData="M54.000,26.000 Q68.000,31.200 80.200,39.800 Q67.500,48.200 54.000,54.400 Q40.500,48.000 27.800,39.800 Q40.000,31.800 54.000,26.000 Z" />
+    <group>
+        <clip-path android:pathData="M27.800,39.800 Q40.500,48.000 54.000,54.400 Q55.000,69.000 54.000,83.200 Q40.000,76.500 28.000,68.400 Q26.600,54.000 27.800,39.800 Z" />
+        <path android:fillColor="#FFF6C90E" android:pathData="M27.232,39.129 L54.000,54.000 L54.000,64.707 L27.232,49.836 Z" />
+        <path android:fillColor="#FFD63230" android:pathData="M27.232,49.241 L42.222,57.569 L42.222,68.871 L27.232,60.543 Z" />
+        <path android:fillColor="#FFF7F3E3" android:pathData="M41.687,57.272 L54.000,64.112 L54.000,75.414 L41.687,68.574 Z" />
+        <path android:fillColor="#FF2364AA" android:pathData="M27.232,59.354 L54.000,74.225 L54.000,83.742 L27.232,68.871 Z" />
+        <path android:fillColor="#FF1A1A1A" android:pathData="M32.050,54.892 L37.404,57.866 L37.404,62.625 L32.050,59.651 Z" />
+        <path android:fillColor="#FF2364AA" android:pathData="M44.899,61.436 L49.717,64.112 L49.717,70.061 L44.899,67.384 Z" />
+    </group>
+    <group>
+        <clip-path android:pathData="M80.200,39.800 Q67.500,48.200 54.000,54.400 Q55.000,69.000 54.000,83.200 Q68.000,76.500 80.000,68.400 Q81.400,54.000 80.200,39.800 Z" />
+        <path android:fillColor="#FF2364AA" android:pathData="M54.000,54.000 L67.919,46.267 L67.919,59.354 L54.000,67.086 Z" />
+        <path android:fillColor="#FFF7F3E3" android:pathData="M67.384,46.565 L80.768,39.129 L80.768,52.215 L67.384,59.651 Z" />
+        <path android:fillColor="#FFF6C90E" android:pathData="M54.000,66.492 L80.768,51.621 L80.768,60.543 L54.000,75.414 Z" />
+        <path android:fillColor="#FFD63230" android:pathData="M54.000,74.819 L80.768,59.948 L80.768,68.871 L54.000,83.742 Z" />
+        <path android:fillColor="#FF1A1A1A" android:pathData="M59.889,65.599 L65.243,62.625 L65.243,66.789 L59.889,69.763 Z" />
+        <path android:fillColor="#FFD63230" android:pathData="M70.061,49.836 L75.414,46.862 L75.414,52.215 L70.061,55.190 Z" />
+    </group>
+    <path android:fillColor="#FFF5BE18" android:pathData="M54.000,22.000 C55.400,26.800 60.600,29.500 60.200,34.800 C59.800,38.400 57.200,40.400 54.000,40.600 C50.800,40.400 48.200,38.400 47.800,34.800 C47.400,29.500 52.600,26.800 54.000,22.000 Z" android:strokeColor="#FF1D1D1B" android:strokeWidth="1.150" />
+    <path android:fillColor="#FFFFF3A1" android:fillAlpha="0.850" android:pathData="M53.400,33.400 L53.261,34.615 L52.873,35.589 L52.312,36.130 L51.688,36.130 L51.127,35.589 L50.739,34.615 L50.600,33.400 L50.739,32.185 L51.127,31.211 L51.688,30.670 L52.312,30.670 L52.873,31.211 L53.261,32.185 Z" />
+    <path android:fillColor="#00000000" android:pathData="M54.000,26.000 Q68.000,31.200 80.200,39.800 Q67.500,48.200 54.000,54.400 Q40.500,48.000 27.800,39.800 Q40.000,31.800 54.000,26.000 Z" android:strokeColor="#FF1D1D1B" android:strokeWidth="1.200" />
+    <path android:fillColor="#00000000" android:pathData="M27.800,39.800 Q40.500,48.000 54.000,54.400 Q55.000,69.000 54.000,83.200 Q40.000,76.500 28.000,68.400 Q26.600,54.000 27.800,39.800 Z" android:strokeColor="#FF1D1D1B" android:strokeWidth="1.200" />
+    <path android:fillColor="#00000000" android:pathData="M80.200,39.800 Q67.500,48.200 54.000,54.400 Q55.000,69.000 54.000,83.200 Q68.000,76.500 80.000,68.400 Q81.400,54.000 80.200,39.800 Z" android:strokeColor="#FF1D1D1B" android:strokeWidth="1.200" />
+</vector>
